@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Neon Identity Loop",
+    "category": "Brand animation",
+    "summary": "A looping identity animation built around glowing lines, logo deformation, and atmospheric transitions.",
+    "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "demoUrl": "https://www.behance.net/search/projects/branding%20animation",
+    "tools": ["After Effects", "Blender", "Cinema 4D"],
+    "featured": true,
+    "year": "2026"
+  },
+  {
+    "title": "Orbit UI Transitions",
+    "category": "Product motion",
+    "summary": "A sequence of interface transitions designed to make dense product flows feel intuitive and premium.",
+    "coverImage": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80",
+    "demoUrl": "https://www.behance.net/search/projects/ui%20motion",
+    "tools": ["Framer Motion", "Figma", "React"],
+    "featured": true,
+    "year": "2025"
+  },
+  {
+    "title": "Kinetic Product Explainer",
+    "category": "3D showcase",
+    "summary": "A stylised explainer sequence that mixes 3D shapes, camera moves, and energetic cut pacing.",
+    "coverImage": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80",
+    "demoUrl": "https://www.behance.net/search/projects/3d%20animation",
+    "tools": ["Three.js", "Blender", "Premiere Pro"],
+    "featured": false,
+    "year": "2024"
+  }
+]
+

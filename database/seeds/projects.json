@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Aurora Commerce",
+    "slug": "aurora-commerce",
+    "summary": "A cinematic product commerce experience with layered motion, immersive product reveals, and editorial storytelling.",
+    "description": "Aurora Commerce combines React-based interaction design, high-polish animation systems, and backend-managed portfolio content to simulate a luxury retail launch site.",
+    "coverImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["E-commerce", "Brand storytelling", "3D visuals"],
+    "stack": ["React", "Framer Motion", "Three.js", "Node.js"],
+    "liveUrl": "https://example.com/aurora-commerce",
+    "repoUrl": "https://github.com/example/aurora-commerce",
+    "featured": true,
+    "year": "2026"
+  },
+  {
+    "title": "Atlas Motion Lab",
+    "slug": "atlas-motion-lab",
+    "summary": "A studio microsite focused on kinetic typography, campaign visuals, and premium motion-led layouts.",
+    "description": "Atlas Motion Lab demonstrates how a portfolio can frame animation work as a strategic design tool with modular sections, API-backed updates, and a strong visual tone.",
+    "coverImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Studio site", "Motion direction", "Creative dev"],
+    "stack": ["React", "CSS", "Express", "MongoDB"],
+    "liveUrl": "https://example.com/atlas-motion-lab",
+    "repoUrl": "https://github.com/example/atlas-motion-lab",
+    "featured": true,
+    "year": "2025"
+  },
+  {
+    "title": "Pulse Finance Portal",
+    "slug": "pulse-finance-portal",
+    "summary": "A data-dense interface prototype that uses motion and contrast to make financial dashboards feel sharp and approachable.",
+    "description": "Pulse Finance Portal pairs crisp layouts with subtle transitions, strong typography, and reusable backend-fed content to show a wider product design range.",
+    "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Dashboard", "UI systems", "Data visualisation"],
+    "stack": ["React", "Express", "MongoDB"],
+    "liveUrl": "https://example.com/pulse-finance-portal",
+    "repoUrl": "https://github.com/example/pulse-finance-portal",
+    "featured": false,
+    "year": "2024"
+  }
+]
+
